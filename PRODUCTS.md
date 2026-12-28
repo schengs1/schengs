@@ -6,9 +6,9 @@
 - 主体与 SEO 文件交叉映射：CROSS-MAPPING.md
 - 官网：https://schengs.com
 
-Model count: 58 (37 switches, 21 wireless APs).
+Model count: 58 (39 switches, 19 wireless APs).
 
-## Switches (37 models)
+## Switches (39 models)
 
 | Model | Description | Key specs | Platform / OS | Official product page |
 | --- | --- | --- | --- | --- |
