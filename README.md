@@ -25,6 +25,7 @@
 | WebSite 实体 @id | https://schengs.com/#website |
 | GitHub 公开门户 | https://github.com/schengs1/schengs |
 | 映射规范 | CROSS-MAPPING.md |
+| 型号目录 | PRODUCTS.md（官网已发布 58 个型号） |
 
 ### 结构化实体声明（对应官网 Organization JSON-LD）
 
